@@ -39,27 +39,6 @@ Each review comment contains four sections:
 - **Suggested Test Cases** -- concrete, numbered test cases referencing specific functions and edge cases
 - **Other Observations** -- logic bugs, race conditions, error handling gaps, performance notes
 
-## Setup
-
-### 1. Add the secret
-
-In your GitHub repository: **Settings > Secrets and variables > Actions > New repository secret**
-
-| Name | Value |
-|------|-------|
-| `ANTHROPIC_API_KEY` | Your Anthropic API key |
-
-`GITHUB_TOKEN` is provided automatically by GitHub Actions -- no extra configuration needed.
-
-### 2. Push this repo
-
-```bash
-git remote add origin https://github.com/YOUR_USERNAME/pr-review-agent.git
-git push -u origin main
-```
-
-The workflow triggers automatically on the next pull request.
-
 ## Project structure
 
 ```
